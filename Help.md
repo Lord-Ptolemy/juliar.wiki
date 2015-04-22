@@ -1,0 +1,2 @@
+Due to timing restraints, I would greatly appreciate any help I can get in order to make this language perfect. Please visit 
+ http://s13.zifboards.com/juliar and post that you want to join the team. Thanks for reading this! Again, let's make this language great!
